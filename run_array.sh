@@ -17,7 +17,7 @@
 cd "$SLURM_SUBMIT_DIR"
 export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
 
-module load mamba
+module load mamba/py3.12
 eval "$(conda shell.bash hook)"
 conda activate rsd-dorms
 
