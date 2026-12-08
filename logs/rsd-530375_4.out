@@ -1,0 +1,5 @@
+Job 530375, task 4   Host: gl3010.arc-ts.umich.edu
+alpha = 0.4, 1000 markets of 1000 students, 36.3 s
+Average rank, RSD:     124.19
+Average rank, lottery: 500.27   (theory: 500.5)
+Saved results/alpha_0.4.csv

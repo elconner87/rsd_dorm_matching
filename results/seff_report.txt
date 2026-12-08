@@ -1,0 +1,143 @@
+Job ID: 529075
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:02
+CPU Efficiency: 33.33% of 00:00:06 core-walltime
+Job Wall-clock time: 00:00:06
+Memory Utilized: 99.16 MB
+Memory Efficiency: 9.68% of 1.00 GB (1.00 GB/node)
+
+Job ID: 530380
+Array Job ID: 530375_0
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:29
+CPU Efficiency: 85.29% of 00:00:34 core-walltime
+Job Wall-clock time: 00:00:34
+Memory Utilized: 89.63 MB
+Memory Efficiency: 29.88% of 300.00 MB (300.00 MB/node)
+
+Job ID: 530381
+Array Job ID: 530375_1
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:32
+CPU Efficiency: 91.43% of 00:00:35 core-walltime
+Job Wall-clock time: 00:00:35
+Memory Utilized: 91.11 MB
+Memory Efficiency: 30.37% of 300.00 MB (300.00 MB/node)
+
+Job ID: 530382
+Array Job ID: 530375_2
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:32
+CPU Efficiency: 91.43% of 00:00:35 core-walltime
+Job Wall-clock time: 00:00:35
+Memory Utilized: 54.36 MB
+Memory Efficiency: 18.12% of 300.00 MB (300.00 MB/node)
+
+Job ID: 530383
+Array Job ID: 530375_3
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:36
+CPU Efficiency: 94.74% of 00:00:38 core-walltime
+Job Wall-clock time: 00:00:38
+Memory Utilized: 54.30 MB
+Memory Efficiency: 18.10% of 300.00 MB (300.00 MB/node)
+
+Job ID: 530384
+Array Job ID: 530375_4
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:37
+CPU Efficiency: 92.50% of 00:00:40 core-walltime
+Job Wall-clock time: 00:00:40
+Memory Utilized: 92.19 MB
+Memory Efficiency: 30.73% of 300.00 MB (300.00 MB/node)
+
+Job ID: 530385
+Array Job ID: 530375_5
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:38
+CPU Efficiency: 92.68% of 00:00:41 core-walltime
+Job Wall-clock time: 00:00:41
+Memory Utilized: 91.29 MB
+Memory Efficiency: 30.43% of 300.00 MB (300.00 MB/node)
+
+Job ID: 530386
+Array Job ID: 530375_6
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:44
+CPU Efficiency: 95.65% of 00:00:46 core-walltime
+Job Wall-clock time: 00:00:46
+Memory Utilized: 54.38 MB
+Memory Efficiency: 18.13% of 300.00 MB (300.00 MB/node)
+
+Job ID: 530387
+Array Job ID: 530375_7
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:46
+CPU Efficiency: 95.83% of 00:00:48 core-walltime
+Job Wall-clock time: 00:00:48
+Memory Utilized: 54.31 MB
+Memory Efficiency: 18.10% of 300.00 MB (300.00 MB/node)
+
+Job ID: 530388
+Array Job ID: 530375_8
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:50
+CPU Efficiency: 94.34% of 00:00:53 core-walltime
+Job Wall-clock time: 00:00:53
+Memory Utilized: 54.22 MB
+Memory Efficiency: 18.07% of 300.00 MB (300.00 MB/node)
+
+Job ID: 530389
+Array Job ID: 530375_9
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:54
+CPU Efficiency: 93.10% of 00:00:58 core-walltime
+Job Wall-clock time: 00:00:58
+Memory Utilized: 104.41 MB
+Memory Efficiency: 34.80% of 300.00 MB (300.00 MB/node)
+
+Job ID: 530375
+Array Job ID: 530375_10
+Cluster: greatlakes
+User/Group: elconner/elconner
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:56
+CPU Efficiency: 98.25% of 00:00:57 core-walltime
+Job Wall-clock time: 00:00:57
+Memory Utilized: 54.21 MB
+Memory Efficiency: 18.07% of 300.00 MB (300.00 MB/node)
+

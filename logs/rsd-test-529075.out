@@ -1,0 +1,13 @@
+Job ID: 529075   Host: gl3039.arc-ts.umich.edu
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/elconner/rsd_dorm_matching
+collected 6 items
+
+tests/test_rsd.py ......                                                 [100%]
+
+============================== 6 passed in 0.59s ===============================
+alpha = 0.0, 20 markets of 1000 students, 0.6 s
+Average rank, RSD:     6.38
+Average rank, lottery: 499.33   (theory: 500.5)
+Saved results/alpha_0.0.csv
