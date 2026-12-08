@@ -5,8 +5,8 @@
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=1
-#SBATCH --mem=1G
-#SBATCH --time=00:10:00
+#SBATCH --mem=300M          (was 1G: 99 MB used so have some wiggle room)
+#SBATCH --time=00:03:00     (was 00:10:00: each task needs about 1 minute)
 #SBATCH --array=0-10
 #SBATCH --output=logs/%x-%A_%a.out
 #SBATCH --error=logs/%x-%A_%a.err

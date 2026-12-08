@@ -10,7 +10,7 @@ import glob
 import statistics
 
 import matplotlib
-matplotlib.use("Agg")              # save the plot to a file; no screen needed
+matplotlib.use("Agg")              # save the plot to a file
 import matplotlib.pyplot as plt
 
 N = 1000                           # students per market (same as rsd.py)
